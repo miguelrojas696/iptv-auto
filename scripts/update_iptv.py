@@ -7,7 +7,15 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 EPG_SOURCES = [
-    "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
+    "https://iptv-epg.org/files/epg-pe.xml.gz",
+    "https://iptv-epg.org/files/epg-cl.xml.gz",
+    "https://iptv-epg.org/files/epg-ve.xml.gz",
+    "https://iptv-epg.org/files/epg-gt.xml.gz",
+    "https://iptv-epg.org/files/epg-mx.xml.gz",
+    "https://iptv-epg.org/files/epg-co.xml.gz",
+    "https://iptv-epg.org/files/epg-ar.xml.gz",
+    "https://iptv-epg.org/files/epg-uy.xml.gz",
+    "https://iptv-epg.org/files/epg-es.xml.gz",
 ]
 
 # tvg-id de tu M3U -> (nombre visible, logo_url, keywords de búsqueda)
